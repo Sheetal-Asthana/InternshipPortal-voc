@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E6D8C3;
+    min-height: 100vh;
+    animation: fadeInBody 1s ease-in;
+}
+
+@keyframes fadeInBody {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(2,250px);
+    grid-gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.container div{
+    border: 1px solid rgb(153, 150, 150);
+    background-color: #F5F5F0;
+    padding: 0px 10px 10px 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    font-size: 14px;
+    transform: translateY(0);
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background-color 0.4s ease;
+    animation: fadeInCard 0.8s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInCard {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+h2{
+    font-weight: bolder;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.container div:hover{
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+    background-color: #F0EFE9;
+}
+
+a{
+    color: white;
+    background-color: #5D866C;
+    display: inline-block;
+    margin-left: 30%;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+     transition: 
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+a:hover {
+  background-color: #54473F;
+  color: white;
+  transform: scale(1.05);
+}
